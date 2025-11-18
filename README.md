@@ -1,4 +1,4 @@
-# React Coding Exercise — Listings Manager
+# React Coding Exercise — Listings Manager ✅ **COMPLETED**
 
 Thank you for your interest in joining the **iGnosis Tech Engineering Team**.  
 This repository contains a coding exercise used in our recruitment process for frontend engineering roles.
